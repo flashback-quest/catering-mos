@@ -7,43 +7,192 @@
     <meta name="description" content="Заказ кейтеринга, выездных фуршетов и гастробоксов в Москве и МО. До 7 персональных предложений от проверенных ресторанов за 30 минут. Скидки до 30% на готовые сеты.">
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1f2937; line-height: 1.5; background-color: #f9fafb; }
-        .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-        header { background: #ffffff; padding: 16px 0; border-bottom: 1px solid #e5e7eb; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #1f2937;
+            line-height: 1.5;
+            background-color: #faf9f6;
+        }
+        .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            padding: 16px 0;
+            border-bottom: 1px solid #f1ece6;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
         .header-inner { display: flex; justify-content: space-between; align-items: center; }
-        .logo { font-weight: 800; font-size: 20px; color: #111827; letter-spacing: -0.5px; }
+        .logo { font-weight: 800; font-size: 22px; color: #111827; letter-spacing: -0.5px; display: flex; align-items: center; gap: 8px; }
         .logo span { color: #e11d48; }
-        .badge { background: #ffe4e6; color: #be123c; font-size: 13px; font-weight: 600; padding: 4px 10px; border-radius: 20px; }
-        .hero { background: linear-gradient(rgba(17, 24, 39, 0.72), rgba(17, 24, 39, 0.78)), url('https://unsplash.com') center/cover no-repeat; color: #ffffff; padding: 72px 0; text-align: center; }
-        .hero h1 { font-size: 36px; font-weight: 800; line-height: 1.2; max-width: 780px; margin: 0 auto 20px; }
-        .hero p { font-size: 18px; color: #e5e7eb; max-width: 650px; margin: 0 auto 32px; }
-        .btn { display: inline-block; background-color: #e11d48; color: #ffffff; font-size: 17px; font-weight: 700; text-decoration: none; padding: 16px 32px; border-radius: 10px; transition: background 0.2s; box-shadow: 0 4px 14px rgba(225, 29, 72, 0.4); }
-        .btn:hover { background-color: #be123c; }
-        .sub-btn { font-size: 13px; color: #d1d5db; margin-top: 12px; }
-        .section { padding: 56px 0; }
-        .section-title { font-size: 28px; font-weight: 800; text-align: center; margin-bottom: 36px; color: #111827; }
-        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-        .card { background: #ffffff; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border: 1px solid #f3f4f6; display: flex; flex-direction: column; }
-        .card img { width: 100%; height: 200px; object-fit: cover; }
-        .card-body { padding: 24px; flex-grow: 1; display: flex; flex-direction: column; }
+        .badge {
+            background: linear-gradient(135deg, #ffe4e6 0%, #fecdd3 100%);
+            color: #be123c;
+            font-size: 13px;
+            font-weight: 700;
+            padding: 6px 14px;
+            border-radius: 99px;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(17, 24, 39, 0.68), rgba(17, 24, 39, 0.82)), url('images/hero-bg.jpg') center/cover no-repeat;
+            background-color: #27272a;
+            color: #ffffff;
+            padding: 88px 0 110px;
+            text-align: center;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            padding: 6px 16px;
+            border-radius: 99px;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 20px;
+            color: #f9fafb;
+        }
+        .hero h1 { font-size: 40px; font-weight: 800; line-height: 1.15; max-width: 800px; margin: 0 auto 20px; letter-spacing: -0.5px; }
+        .hero p { font-size: 18px; color: #e5e7eb; max-width: 640px; margin: 0 auto 36px; }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #f43f5e 0%, #e11d48 100%);
+            color: #ffffff;
+            font-size: 17px;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 18px 36px;
+            border-radius: 12px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 10px 25px rgba(225, 29, 72, 0.45);
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 30px rgba(225, 29, 72, 0.55);
+        }
+        .sub-btn { font-size: 13px; color: #d1d5db; margin-top: 14px; }
+
+        .trust-bar {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            border: 1px solid #f1ece6;
+            padding: 24px;
+            margin-top: -48px;
+            position: relative;
+            z-index: 10;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .trust-item strong { display: block; font-size: 22px; font-weight: 800; color: #e11d48; margin-bottom: 4px; }
+        .trust-item span { font-size: 14px; color: #4b5563; }
+
+        .section { padding: 64px 0; }
+        .section-title { font-size: 30px; font-weight: 800; text-align: center; margin-bottom: 12px; color: #111827; letter-spacing: -0.5px; }
+        .section-subtitle { text-align: center; color: #6b7280; max-width: 560px; margin: 0 auto 40px; font-size: 16px; }
+        
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
+        
+        .card {
+            background: #ffffff;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+            border: 1px solid #f1ece6;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 35px rgba(0, 0, 0, 0.09);
+        }
+        .card-img-wrap { position: relative; height: 220px; overflow: hidden; background: #e5e7eb; }
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        .card:hover img { transform: scale(1.06); }
+        .price-tag {
+            position: absolute;
+            bottom: 12px;
+            left: 12px;
+            background: rgba(17, 24, 39, 0.85);
+            backdrop-filter: blur(4px);
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 8px;
+        }
+        .card-body { padding: 26px; flex-grow: 1; display: flex; flex-direction: column; }
         .card h3 { font-size: 20px; margin-bottom: 10px; color: #111827; }
-        .card p { font-size: 15px; color: #4b5563; margin-bottom: 20px; flex-grow: 1; }
-        .card-link { color: #e11d48; font-weight: 700; text-decoration: none; font-size: 15px; }
-        .card-link:hover { text-decoration: underline; }
-        .steps { background: #ffffff; border-top: 1px solid #e5e7eb; border-bottom: 1px solid #e5e7eb; }
-        .step-box { text-align: center; padding: 20px; }
-        .step-num { width: 44px; height: 44px; background: #ffe4e6; color: #e11d48; font-weight: 800; font-size: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; }
-        .step-box h3 { font-size: 18px; margin-bottom: 8px; }
+        .card p { font-size: 15px; color: #4b5563; margin-bottom: 22px; flex-grow: 1; }
+        .card-link {
+            display: inline-flex;
+            align-items: center;
+            color: #e11d48;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 15px;
+            transition: gap 0.2s ease;
+            gap: 6px;
+        }
+        .card-link:hover { gap: 10px; text-decoration: underline; }
+
+        .steps { background: #ffffff; border-top: 1px solid #f1ece6; border-bottom: 1px solid #f1ece6; }
+        .step-box {
+            background: #faf9f6;
+            border-radius: 16px;
+            padding: 28px 24px;
+            text-align: center;
+            border: 1px solid #f1ece6;
+        }
+        .step-num {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #ffe4e6 0%, #fecdd3 100%);
+            color: #e11d48;
+            font-weight: 800;
+            font-size: 20px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 18px;
+        }
+        .step-box h3 { font-size: 18px; margin-bottom: 8px; color: #111827; }
         .step-box p { font-size: 15px; color: #4b5563; }
-        .cta-block { background: #111827; color: #ffffff; border-radius: 16px; padding: 48px 24px; text-align: center; }
-        .cta-block h2 { font-size: 28px; margin-bottom: 14px; }
-        .cta-block p { color: #d1d5db; max-width: 600px; margin: 0 auto 28px; font-size: 16px; }
-        footer { background: #f3f4f6; padding: 32px 0; font-size: 13px; color: #6b7280; text-align: center; border-top: 1px solid #e5e7eb; }
+
+        .cta-block {
+            background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+            color: #ffffff;
+            border-radius: 22px;
+            padding: 56px 28px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(17, 24, 39, 0.15);
+        }
+        .cta-block h2 { font-size: 30px; margin-bottom: 14px; letter-spacing: -0.5px; }
+        .cta-block p { color: #d1d5db; max-width: 580px; margin: 0 auto 32px; font-size: 16px; }
+
+        footer { background: #f3f1ed; padding: 36px 0; font-size: 13px; color: #6b7280; text-align: center; border-top: 1px solid #e7e4de; }
         footer p { margin-bottom: 8px; }
-        @media (max-width: 640px) {
-            .hero h1 { font-size: 26px; }
+
+        @media (max-width: 768px) {
+            .trust-bar { grid-template-columns: 1fr; margin-top: -30px; gap: 16px; }
+            .hero { padding: 64px 0 80px; }
+            .hero h1 { font-size: 28px; }
             .hero p { font-size: 16px; }
-            .section-title { font-size: 23px; }
+            .section-title { font-size: 24px; }
+            .badge { display: none; }
         }
     </style>
 </head>
@@ -51,42 +200,73 @@
 
 <header>
     <div class="container header-inner">
-        <div class="logo">Кейтеринг<span>Москва</span></div>
+        <div class="logo">🍽️ Кейтеринг<span>Москва</span></div>
         <div class="badge">Москва и МО • Скидки до 30%</div>
     </div>
 </header>
 
 <section class="hero">
     <div class="container">
-        <h1>Кейтеринг, фуршеты и гастробоксы в Москве и МО под ключ</h1>
-        <p>Получите до 7 персональных предложений от проверенных ресторанов и кейтеринг-служб за 30 минут. Экономия до 30% на готовых сетах без наценок и скрытых комиссий.</p>
+        <div class="hero-tag">Сервис подбора кейтеринга №1 в Москве</div>
+        <h1>Кейтеринг, фуршеты и гастробоксы под ключ за 30 минут</h1>
+        <p>Получите до 7 персональных предложений от проверенных ресторанов и кейтеринг-служб. Экономия до 30% на готовых сетах без наценок и скрытых комиссий.</p>
         <a href="https://caterme.ru/p/caterme_mos" class="btn" target="_blank" rel="nofollow noopener">Рассчитать меню бесплатно</a>
         <div class="sub-btn">Бесплатный подбор под ваш бюджет и формат мероприятия</div>
     </div>
 </section>
 
+<div class="container">
+    <div class="trust-bar">
+        <div class="trust-item">
+            <strong>30 минут</strong>
+            <span>Среднее время получения первых меню</span>
+        </div>
+        <div class="trust-item">
+            <strong>До 7 смет</strong>
+            <span>На выбор от проверенных площадок</span>
+        </div>
+        <div class="trust-item">
+            <strong>0 ₽ комиссия</strong>
+            <span>Прямые цены ресторанов без накруток</span>
+        </div>
+    </div>
+</div>
+
 <section class="section">
     <div class="container">
         <h2 class="section-title">Популярные форматы для офиса и праздника</h2>
+        <p class="section-subtitle">Выберите подходящий вариант — от быстрой доставки коробок с закусками до полного ресторанного обслуживания</p>
+        
         <div class="grid-3">
             <div class="card">
-                <img src="https://unsplash.com" alt="Фуршет в офис">
+                <div class="card-img-wrap">
+                    <img src="images/furshet.jpg" alt="Фуршет в офис">
+                    <div class="price-tag">от 1 200 ₽ / чел</div>
+                </div>
                 <div class="card-body">
                     <h3>Фуршет в офис и на мероприятие</h3>
                     <p>Канапе, брускетты, тарталетки, мини-бургеры и горячие закуски. С доставкой в боксах или с полным накрытием и работой официантов.</p>
                     <a href="https://caterme.ru/p/caterme_mos" class="card-link" target="_blank" rel="nofollow noopener">Подобрать меню фуршета →</a>
                 </div>
             </div>
+
             <div class="card">
-                <img src="https://unsplash.com" alt="Готовые гастробоксы">
+                <div class="card-img-wrap">
+                    <img src="images/gastrobox.jpg" alt="Готовые гастробоксы">
+                    <div class="price-tag">от 2 900 ₽ / сет</div>
+                </div>
                 <div class="card-body">
                     <h3>Готовые гастробоксы с доставкой</h3>
                     <p>Идеально для корпоратива в офисе, дня рождения или деловой встречи. Стильные коробки, которые не требуют посуды и долгой подготовки.</p>
                     <a href="https://caterme.ru/p/caterme_mos" class="card-link" target="_blank" rel="nofollow noopener">Смотреть готовые сеты →</a>
                 </div>
             </div>
+
             <div class="card">
-                <img src="https://unsplash.com" alt="Выездной банкет">
+                <div class="card-img-wrap">
+                    <img src="images/banquet.jpg" alt="Выездной банкет">
+                    <div class="price-tag">от 2 500 ₽ / чел</div>
+                </div>
                 <div class="card-body">
                     <h3>Выездной банкет и кофе-брейки</h3>
                     <p>Организация питания для конференций, тренингов, свадеб и юбилеев. Полное сопровождение, мебель, текстиль и обслуживание.</p>
@@ -100,6 +280,7 @@
 <section class="section steps">
     <div class="container">
         <h2 class="section-title">Как получить расчёт за 30 минут</h2>
+        <p class="section-subtitle">Всего 3 простых шага отделяют вас от готового праздничного стола</p>
         <div class="grid-3">
             <div class="step-box">
                 <div class="step-num">1</div>
