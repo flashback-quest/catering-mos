@@ -120,7 +120,7 @@
             border-radius: 10px;
             border: 1.5px solid rgba(253, 230, 138, 0.55);
             transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
-            box-shadow: 0 22px 45px rgba(24, 15, 38, 0.28), 0 6px 14px rgba(24, 15, 38, 0.16);
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.50), 0 6px 14px rgba(127, 29, 29, 0.60);
             letter-spacing: 0.3px;
         }
         .btn:hover {
@@ -161,6 +161,7 @@
             font-weight: 700;
             color: #7f1d1d;
             margin-bottom: 6px;
+            text-shadow: 0 2px 6px rgba(127, 29, 29, 0.16);
         }
         .trust-item span { font-size: 14px; color: #44403c; }
 
@@ -171,6 +172,7 @@
             text-align: center;
             margin-bottom: 14px;
             color: #1c1917;
+            text-shadow: 0 4px 12px rgba(20, 12, 34, 0.34), 0 1px 2px rgba(20, 12, 34, 0.22);
         }
         .section-divider {
             width: 60px;
@@ -178,6 +180,7 @@
             background: linear-gradient(90deg, #b45309, #fde68a, #b45309);
             margin: 0 auto 18px;
             border-radius: 2px;
+            box-shadow: 0 2px 6px rgba(180, 83, 9, 0.28);
         }
         .section-subtitle {
             text-align: center;
@@ -201,7 +204,7 @@
         }
         .card:hover {
             transform: translateY(-6px);
-            box-shadow: 0 30px 60px rgba(20, 12, 34, 0.40), 0 12px 24px rgba(20, 12, 34, 0.26), 0 0 0 1.5px #8e74b0;
+            box-shadow: 0 30px 60px rgba(20, 12, 34, 0.72), 0 12px 24px rgba(20, 12, 34, 0.50), 0 0 0 1.5px #8e74b0;
         }
         .card-img-wrap { position: relative; height: 240px; overflow: hidden; background: #e7e5e4; border-bottom: 1px solid #e5ddf0; }
         .card img {
@@ -226,7 +229,13 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
         }
         .card-body { padding: 28px; flex-grow: 1; display: flex; flex-direction: column; }
-        .card h3 { font-size: 20px; margin-bottom: 12px; color: #1c1917; font-weight: 700; }
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: #1c1917;
+            font-weight: 700;
+            text-shadow: 0 2px 6px rgba(20, 12, 34, 0.20);
+        }
         .card p { font-size: 15px; color: #57534e; margin-bottom: 24px; flex-grow: 1; }
         .card-link {
             display: inline-flex;
@@ -250,27 +259,26 @@
             background-attachment: fixed;
             background-color: #291216;
             color: #ffffff;
-            border-top: 1.5px solid rgba(253, 230, 138, 0.35);
-            border-bottom: 1.5px solid rgba(253, 230, 138, 0.35);
+            border-top: 1.5px solid rgba(253, 230, 138, 0.45);
+            border-bottom: 1.5px solid rgba(253, 230, 138, 0.45);
             box-shadow: 0 -10px 30px rgba(16, 10, 28, 0.28), 0 14px 36px rgba(16, 10, 28, 0.36);
         }
-        .steps .section-title { color: #ffffff; text-shadow: 0 2px 10px rgba(0,0,0,0.45); }
+        .steps .section-title { color: #ffffff; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.55); }
         .steps .section-subtitle { color: #f5f5f4; }
         .step-box {
-            background: rgba(24, 14, 18, 0.45);
+            background: rgba(24, 14, 18, 0.48);
             backdrop-filter: blur(12px);
             border-radius: 16px;
             padding: 34px 26px;
             text-align: center;
             border: 1.5px solid rgba(253, 230, 138, 0.45);
-            box-shadow: 0 24px 50px rgba(20, 12, 34, 0.65), 0 8px 20px rgba(20, 12, 34, 0.45), 0 0 0 1.5px #a892c4;
-            border: 1.5px solid #9d8bb8;
+            box-shadow: 0 22px 46px rgba(0, 0, 0, 0.58), 0 8px 18px rgba(0, 0, 0, 0.42);
             transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
         }
         .step-box:hover {
             transform: translateY(-4px);
-            background: rgba(24, 14, 18, 0.58);
-            box-shadow: 0 24px 48px rgba(0, 0, 0, 0.58), 0 8px 18px rgba(0, 0, 0, 0.40);
+            background: rgba(24, 14, 18, 0.60);
+            box-shadow: 0 26px 52px rgba(0, 0, 0, 0.68), 0 10px 22px rgba(0, 0, 0, 0.48);
         }
         .step-num {
             width: 52px;
@@ -288,7 +296,7 @@
             border: 1.5px solid #fffbeb;
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
         }
-        .step-box h3 { font-size: 19px; margin-bottom: 10px; color: #ffffff; }
+        .step-box h3 { font-size: 19px; margin-bottom: 10px; color: #ffffff; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); }
         .step-box p { font-size: 15px; color: #e7e5e4; }
 
         .guarantees-grid {
@@ -299,16 +307,15 @@
         }
         .guarantee-item {
             background: #ffffff;
-            border: 1px solid #b59fd0;
+            border: 1.5px solid #9d8bb8;
             border-radius: 14px;
             padding: 26px;
             box-shadow: 0 24px 50px rgba(20, 12, 34, 0.65), 0 8px 20px rgba(20, 12, 34, 0.45), 0 0 0 1.5px #a892c4;
-            border: 1.5px solid #9d8bb8;
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
         .guarantee-item:hover {
             transform: translateY(-4px);
-            box-shadow: 0 24px 46px rgba(20, 12, 34, 0.36), 0 8px 20px rgba(20, 12, 34, 0.24), 0 0 0 1.5px #8e74b0;
+            box-shadow: 0 28px 56px rgba(20, 12, 34, 0.72), 0 10px 24px rgba(20, 12, 34, 0.50), 0 0 0 1.5px #8e74b0;
         }
         .guarantee-icon {
             width: 48px;
@@ -326,6 +333,7 @@
             font-size: 17px;
             color: #1c1917;
             margin-bottom: 8px;
+            text-shadow: 0 2px 6px rgba(20, 12, 34, 0.18);
         }
         .guarantee-item p {
             font-size: 14px;
@@ -343,10 +351,10 @@
             border-radius: 22px;
             padding: 72px 32px;
             text-align: center;
-            box-shadow: 0 24px 50px rgba(20, 12, 34, 0.65), 0 8px 20px rgba(20, 12, 34, 0.45), 0 0 0 1.5px #a892c4;
-            border: 1.5px solid #9d8bb8;
+            border: 1.5px solid rgba(253, 230, 138, 0.45);
+            box-shadow: 0 24px 50px rgba(20, 12, 34, 0.65), 0 8px 20px rgba(20, 12, 34, 0.45);
         }
-        .cta-block h2 { font-size: 34px; margin-bottom: 16px; text-shadow: 0 2px 12px rgba(0,0,0,0.5); }
+        .cta-block h2 { font-size: 34px; margin-bottom: 16px; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.55); }
         .cta-block p { color: #f5f5f4; max-width: 600px; margin: 0 auto 36px; font-size: 17px; }
 
         footer {
