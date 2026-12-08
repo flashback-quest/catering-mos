@@ -21,9 +21,9 @@
         header {
             background: rgba(255, 255, 255, 0.97);
             backdrop-filter: blur(10px);
-            padding: 16px 0;
-            border-bottom: 1px solid #d8cee6;
-            box-shadow: 0 6px 24px rgba(45, 30, 65, 0.10);
+            padding: 18px 0;
+            border-bottom: 1.5px solid #bfa9d8;
+            box-shadow: 0 6px 24px rgba(20, 12, 34, 0.22), 0 2px 6px rgba(20, 12, 34, 0.14);
             position: sticky;
             top: 0;
             z-index: 100;
@@ -39,28 +39,28 @@
             gap: 12px;
         }
         .logo-icon {
-            width: 48px;
-            height: 48px;
-            border-radius: 10px;
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
             background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
-            border: 1px solid rgba(180, 83, 9, 0.35);
-            box-shadow: 0 4px 12px rgba(127, 29, 29, 0.12);
-            display: inline-flex;
+            border: 1.5px solid #d97706;
+            display: flex;
             align-items: center;
             justify-content: center;
+            box-shadow: 0 6px 16px rgba(120, 53, 15, 0.28), 0 2px 5px rgba(20, 12, 34, 0.18);
             flex-shrink: 0;
         }
-        .logo span { color: #7f1d1d; font-style: italic; }
+        .logo span.accent { color: #7f1d1d; font-style: italic; }
         .badge {
             background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
             color: #7f1d1d;
-            border: 1px solid rgba(180, 83, 9, 0.35);
-            box-shadow: 0 4px 12px rgba(127, 29, 29, 0.08);
+            border: 1.5px solid #d97706;
             font-size: 13px;
             font-weight: 700;
             padding: 7px 16px;
             border-radius: 99px;
             letter-spacing: 0.3px;
+            box-shadow: 0 4px 12px rgba(120, 53, 15, 0.20), 0 1px 4px rgba(20, 12, 34, 0.12);
         }
 
         .hero {
@@ -74,13 +74,13 @@
             padding: 110px 0 135px;
             text-align: center;
             position: relative;
-            box-shadow: 0 12px 36px rgba(28, 16, 18, 0.25);
+            box-shadow: 0 14px 36px rgba(16, 10, 28, 0.42);
         }
         .hero-tag {
             display: inline-block;
-            background: rgba(255, 255, 255, 0.12);
+            background: rgba(255, 255, 255, 0.14);
             backdrop-filter: blur(6px);
-            border: 1px solid rgba(253, 230, 138, 0.45);
+            border: 1px solid rgba(253, 230, 138, 0.55);
             padding: 7px 20px;
             border-radius: 99px;
             font-size: 13px;
@@ -89,6 +89,7 @@
             text-transform: uppercase;
             margin-bottom: 24px;
             color: #fde68a;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
         }
         .hero h1 {
             font-size: 46px;
@@ -97,7 +98,7 @@
             max-width: 840px;
             margin: 0 auto 22px;
             letter-spacing: -0.3px;
-            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+            text-shadow: 0 3px 16px rgba(0, 0, 0, 0.55);
         }
         .hero p {
             font-size: 19px;
@@ -105,6 +106,7 @@
             max-width: 660px;
             margin: 0 auto 40px;
             font-weight: 400;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
         }
         
         .btn {
@@ -116,24 +118,24 @@
             text-decoration: none;
             padding: 18px 42px;
             border-radius: 10px;
-            border: 1px solid rgba(253, 230, 138, 0.35);
+            border: 1.5px solid rgba(253, 230, 138, 0.55);
             transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
-            box-shadow: 0 14px 32px rgba(127, 29, 29, 0.55), 0 4px 10px rgba(0, 0, 0, 0.25);
+            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.50), 0 4px 12px rgba(127, 29, 29, 0.65);
             letter-spacing: 0.3px;
         }
         .btn:hover {
             transform: translateY(-2px);
             background: linear-gradient(135deg, #b91c1c 0%, #991b1b 100%);
-            box-shadow: 0 18px 40px rgba(127, 29, 29, 0.65), 0 6px 14px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.60), 0 6px 16px rgba(127, 29, 29, 0.75);
         }
-        .sub-btn { font-size: 13px; color: #d6d3d1; margin-top: 16px; }
+        .sub-btn { font-size: 13px; color: #e7e5e4; margin-top: 16px; }
 
         .trust-bar {
             background: #ffffff;
             border-radius: 16px;
-            box-shadow: 0 20px 48px rgba(45, 30, 65, 0.18), 0 4px 12px rgba(45, 30, 65, 0.08);
-            border: 1px solid #d8cee6;
-            padding: 30px 24px;
+            box-shadow: 0 24px 50px rgba(20, 12, 34, 0.34), 0 8px 20px rgba(20, 12, 34, 0.22), 0 0 0 1.5px #a892c4;
+            border: 1px solid #b59fd0;
+            padding: 32px 24px;
             margin-top: -56px;
             position: relative;
             z-index: 10;
@@ -149,8 +151,8 @@
             right: -12px;
             top: 15%;
             height: 70%;
-            width: 1px;
-            background: #e6dff0;
+            width: 1.5px;
+            background: #d8cee6;
         }
         .trust-item strong {
             display: block;
@@ -160,7 +162,7 @@
             color: #7f1d1d;
             margin-bottom: 6px;
         }
-        .trust-item span { font-size: 14px; color: #57534e; }
+        .trust-item span { font-size: 14px; color: #44403c; }
 
         .section { padding: 80px 0; }
         .section-title {
@@ -179,7 +181,7 @@
         }
         .section-subtitle {
             text-align: center;
-            color: #4b4453;
+            color: #3f3847;
             max-width: 600px;
             margin: 0 auto 48px;
             font-size: 16px;
@@ -191,17 +193,17 @@
             background: #ffffff;
             border-radius: 16px;
             overflow: hidden;
-            box-shadow: 0 16px 38px rgba(45, 30, 65, 0.16), 0 4px 12px rgba(45, 30, 65, 0.08);
-            border: 1px solid #d8cee6;
+            box-shadow: 0 22px 46px rgba(20, 12, 34, 0.30), 0 8px 18px rgba(20, 12, 34, 0.20), 0 0 0 1.5px #a892c4;
+            border: 1px solid #b59fd0;
             display: flex;
             flex-direction: column;
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
         .card:hover {
             transform: translateY(-6px);
-            box-shadow: 0 24px 52px rgba(45, 30, 65, 0.24), 0 8px 18px rgba(45, 30, 65, 0.12);
+            box-shadow: 0 30px 60px rgba(20, 12, 34, 0.40), 0 12px 24px rgba(20, 12, 34, 0.26), 0 0 0 1.5px #8e74b0;
         }
-        .card-img-wrap { position: relative; height: 240px; overflow: hidden; background: #e7e5e4; }
+        .card-img-wrap { position: relative; height: 240px; overflow: hidden; background: #e7e5e4; border-bottom: 1px solid #e5ddf0; }
         .card img {
             width: 100%;
             height: 100%;
@@ -213,15 +215,15 @@
             position: absolute;
             bottom: 14px;
             left: 14px;
-            background: rgba(28, 25, 23, 0.88);
+            background: rgba(24, 20, 18, 0.92);
             backdrop-filter: blur(6px);
-            border: 1px solid rgba(253, 230, 138, 0.35);
+            border: 1.5px solid rgba(253, 230, 138, 0.55);
             color: #fef3c7;
             font-size: 13px;
             font-weight: 600;
             padding: 6px 14px;
             border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
         }
         .card-body { padding: 28px; flex-grow: 1; display: flex; flex-direction: column; }
         .card h3 { font-size: 20px; margin-bottom: 12px; color: #1c1917; font-weight: 700; }
@@ -236,7 +238,7 @@
             transition: gap 0.2s ease, color 0.2s ease;
             gap: 8px;
             padding-top: 12px;
-            border-top: 1px solid #ece6f4;
+            border-top: 1px solid #e5ddf0;
         }
         .card-link:hover { gap: 12px; color: #b45309; }
 
@@ -248,25 +250,26 @@
             background-attachment: fixed;
             background-color: #291216;
             color: #ffffff;
-            border-top: 1px solid rgba(253, 230, 138, 0.2);
-            border-bottom: 1px solid rgba(253, 230, 138, 0.2);
-            box-shadow: 0 14px 40px rgba(28, 14, 18, 0.24);
+            border-top: 1.5px solid rgba(253, 230, 138, 0.35);
+            border-bottom: 1.5px solid rgba(253, 230, 138, 0.35);
+            box-shadow: 0 -10px 30px rgba(16, 10, 28, 0.28), 0 14px 36px rgba(16, 10, 28, 0.36);
         }
-        .steps .section-title { color: #ffffff; }
-        .steps .section-subtitle { color: #e7e5e4; }
+        .steps .section-title { color: #ffffff; text-shadow: 0 2px 10px rgba(0,0,0,0.45); }
+        .steps .section-subtitle { color: #f5f5f4; }
         .step-box {
-            background: rgba(255, 255, 255, 0.08);
-            backdrop-filter: blur(10px);
+            background: rgba(24, 14, 18, 0.45);
+            backdrop-filter: blur(12px);
             border-radius: 16px;
             padding: 34px 26px;
             text-align: center;
-            border: 1px solid rgba(253, 230, 138, 0.28);
-            box-shadow: 0 16px 38px rgba(0, 0, 0, 0.32);
-            transition: transform 0.3s ease, background 0.3s ease;
+            border: 1.5px solid rgba(253, 230, 138, 0.45);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.48), 0 6px 14px rgba(0, 0, 0, 0.32);
+            transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
         }
         .step-box:hover {
             transform: translateY(-4px);
-            background: rgba(255, 255, 255, 0.12);
+            background: rgba(24, 14, 18, 0.58);
+            box-shadow: 0 24px 48px rgba(0, 0, 0, 0.58), 0 8px 18px rgba(0, 0, 0, 0.40);
         }
         .step-num {
             width: 52px;
@@ -281,7 +284,8 @@
             align-items: center;
             justify-content: center;
             margin: 0 auto 20px;
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            border: 1.5px solid #fffbeb;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
         }
         .step-box h3 { font-size: 19px; margin-bottom: 10px; color: #ffffff; }
         .step-box p { font-size: 15px; color: #e7e5e4; }
@@ -294,27 +298,27 @@
         }
         .guarantee-item {
             background: #ffffff;
-            border: 1px solid #d8cee6;
+            border: 1px solid #b59fd0;
             border-radius: 14px;
-            padding: 26px 24px;
-            box-shadow: 0 14px 34px rgba(45, 30, 65, 0.14), 0 4px 10px rgba(45, 30, 65, 0.06);
+            padding: 26px;
+            box-shadow: 0 18px 38px rgba(20, 12, 34, 0.28), 0 6px 16px rgba(20, 12, 34, 0.18), 0 0 0 1.5px #a892c4;
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
         .guarantee-item:hover {
             transform: translateY(-4px);
-            box-shadow: 0 20px 44px rgba(45, 30, 65, 0.20), 0 6px 14px rgba(45, 30, 65, 0.10);
+            box-shadow: 0 24px 46px rgba(20, 12, 34, 0.36), 0 8px 20px rgba(20, 12, 34, 0.24), 0 0 0 1.5px #8e74b0;
         }
         .guarantee-icon {
             width: 48px;
             height: 48px;
             border-radius: 12px;
             background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
-            border: 1px solid rgba(180, 83, 9, 0.35);
-            box-shadow: 0 6px 14px rgba(127, 29, 29, 0.12);
-            display: inline-flex;
+            border: 1.5px solid #d97706;
+            display: flex;
             align-items: center;
             justify-content: center;
             margin-bottom: 16px;
+            box-shadow: 0 6px 14px rgba(120, 53, 15, 0.22), 0 2px 5px rgba(20, 12, 34, 0.14);
         }
         .guarantee-item h4 {
             font-size: 17px;
@@ -337,20 +341,20 @@
             border-radius: 22px;
             padding: 72px 32px;
             text-align: center;
-            box-shadow: 0 26px 56px rgba(45, 30, 65, 0.28), 0 8px 20px rgba(0, 0, 0, 0.18);
-            border: 1px solid rgba(253, 230, 138, 0.3);
+            box-shadow: 0 28px 60px rgba(16, 10, 28, 0.45), 0 10px 24px rgba(16, 10, 28, 0.30), 0 0 0 1.5px rgba(217, 119, 6, 0.55);
+            border: 1.5px solid rgba(253, 230, 138, 0.45);
         }
-        .cta-block h2 { font-size: 34px; margin-bottom: 16px; }
-        .cta-block p { color: #e7e5e4; max-width: 600px; margin: 0 auto 36px; font-size: 17px; }
+        .cta-block h2 { font-size: 34px; margin-bottom: 16px; text-shadow: 0 2px 12px rgba(0,0,0,0.5); }
+        .cta-block p { color: #f5f5f4; max-width: 600px; margin: 0 auto 36px; font-size: 17px; }
 
         footer {
             background: #dcd3e8;
             padding: 40px 0;
             font-size: 13px;
-            color: #4b4453;
+            color: #3f3847;
             text-align: center;
-            border-top: 1px solid #cbbfe0;
-            box-shadow: 0 -6px 24px rgba(45, 30, 65, 0.08);
+            border-top: 1.5px solid #b59fd0;
+            box-shadow: 0 -6px 20px rgba(20, 12, 34, 0.12);
         }
         footer p { margin-bottom: 8px; }
 
@@ -375,14 +379,14 @@
     <div class="container header-inner">
         <div class="logo">
             <span class="logo-icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 4v2"/>
-                    <path d="M4 16a8 8 0 0 1 16 0"/>
-                    <path d="M2 16h20"/>
-                    <path d="M4 19h16"/>
+                <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 17h18"/>
+                    <path d="M5 17a7 7 0 0 1 14 0"/>
+                    <path d="M12 7v3"/>
+                    <circle cx="12" cy="6" r="1"/>
                 </svg>
             </span>
-            <div>Кейтеринг <span>Москва</span></div>
+            <div>Кейтеринг<span class="accent">Москва</span></div>
         </div>
         <div class="badge">Москва и МО • Скидки до 30%</div>
     </div>
@@ -419,7 +423,7 @@
     <div class="container">
         <h2 class="section-title">Популярные форматы для офиса и праздника</h2>
         <div class="section-divider"></div>
-        <p class="section-subtitle">Выберите подходящий вариант — от быстрой доставки коробок с закусками до полного ресторанного обслуживания</p>
+        <p class="section-subtitle">Выберите подходящий вариант — от быстрой доставки боксов с закусками до полного ресторанного обслуживания</p>
         
         <div class="grid-3">
             <div class="card">
@@ -493,46 +497,43 @@
         <p class="section-subtitle">Надёжная организация питания для корпоративных заказчиков и частных мероприятий</p>
         <div class="guarantees-grid">
             <div class="guarantee-item">
-                <span class="guarantee-icon">
+                <div class="guarantee-icon">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/>
                         <line x1="6" y1="17" x2="18" y2="17"/>
                     </svg>
-                </span>
+                </div>
                 <h4>Проверенные кухни</h4>
                 <p>В каталоге участвуют только сертифицированные рестораны и кейтеринги с реальными отзывами.</p>
             </div>
             <div class="guarantee-item">
-                <span class="guarantee-icon">
+                <div class="guarantee-icon">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
                         <polyline points="14 2 14 8 20 8"/>
-                        <path d="m9 15 2 2 4-4"/>
+                        <polyline points="9 15 11 17 15 13"/>
                     </svg>
-                </span>
+                </div>
                 <h4>Документы для юрлиц</h4>
                 <p>Безналичная оплата по счёту и полный комплект закрывающих документов для бухгалтерии компании.</p>
             </div>
             <div class="guarantee-item">
-                <span class="guarantee-icon">
+                <div class="guarantee-icon">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="13" r="8"/>
-                        <path d="M12 9v4l2 2"/>
-                        <path d="M5 3 2 6"/>
-                        <path d="m22 6-3-3"/>
-                        <path d="M12 2v3"/>
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
                     </svg>
-                </span>
+                </div>
                 <h4>Точный тайминг</h4>
                 <p>Доставка строго к назначенному часу в термобоксах с сохранением свежести и температуры блюд.</p>
             </div>
             <div class="guarantee-item">
-                <span class="guarantee-icon">
+                <div class="guarantee-icon">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7f1d1d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                        <path d="m9 12 2 2 4-4"/>
+                        <polyline points="9 12 11 14 15 10"/>
                     </svg>
-                </span>
+                </div>
                 <h4>Честные сметы</h4>
                 <p>Прозрачный расчёт веса порций на гостя и никаких скрытых доплат за подбор предложений.</p>
             </div>
